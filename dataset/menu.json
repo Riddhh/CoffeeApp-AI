@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": "69070ee9a1e7ab6a275e227b",
+      "name": "Iced Latte",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/30/2020/08/ic…",
+      "price": 3.25,
+      "category": "cold",
+      "description": "A classic, simple drink made with a shot of rich espresso and cold mil…"
+    },
+    {
+      "id": "690713898fa7e00220baa5b4",
+      "name": "Iced Cappucino",
+      "image": "https://images.ctfassets.net/v601h1fyjgba/1eje3eJjFrd8FkYxT2jniv/1bd8c…",
+      "price": 3.25,
+      "category": "cold",
+      "description": "This lighter option features espresso and a smaller amount of cold mil…"
+    },
+    {
+      "id": "690717908fa7e00220baa5b5",
+      "name": "Matcha Latte",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2023/06/iced-matcha-l…",
+      "price": 3.45,
+      "category": "cold",
+      "description": "A vibrant green tea drink where ceremonial-grade matcha is whisked and…"
+    },
+    {
+      "id": "690718a28fa7e00220baa5b6",
+      "name": "Iced Mocha",
+      "image": "https://bakingmischief.com/wp-content/uploads/2019/05/iced-mocha-image…",
+      "price": 3.3,
+      "category": "cold",
+      "description": "A decadent blend of rich espresso, cold milk, and chocolate syrup pour…"
+    },
+    {
+      "id": "690718f88fa7e00220baa5b7",
+      "name": "Iced Americano",
+      "image": "https://images.ctfassets.net/v601h1fyjgba/1vlXSpBbgUo9yLzh71tnOT/a1afd…",
+      "price": 3.0,
+      "category": "cold",
+      "description": "A strong and refreshing coffee drink made by pouring shots of espresso…"
+    },
+    {
+      "id": "690719be8fa7e00220baa5b8",
+      "name": "Iced Chocolate",
+      "image": "https://www.cacaobrew.co.uk/cdn/shop/articles/Iced_Chocolate2_bc38211b…",
+      "price": 3.36,
+      "category": "cold",
+      "description": "A cool, non-coffee favorite made with rich cocoa mixed with milk and a…"
+    },
+    {
+      "id": "69071a478fa7e00220baa5b9",
+      "name": "Hot latte",
+      "image": "https://www.allrecipes.com/thmb/SUs7po94w7k2OwqYDjC3H_ZW3JQ=/1500x0/fi…",
+      "price": 3.36,
+      "category": "hot",
+      "description": "A popular warm beverage featuring a shot of espresso combined with ste…"
+    },
+    {
+      "id": "69071aa28fa7e00220baa5ba",
+      "name": "Hot Cappuccino",
+      "image": "https://lilobrunch.com/cdn/shop/products/capuccino.jpg?v=1645735077",
+      "price": 3.4,
+      "category": "hot",
+      "description": "This drink features a shot of espresso and steamed milk, distinguished…"
+    },
+    {
+      "id": "69071e438fa7e00220baa5bb",
+      "name": "Hot Matcha",
+      "image": "https://www.justonecookbook.com/wp-content/uploads/2022/12/Matcha-Latt…",
+      "price": 3.45,
+      "category": "hot",
+      "description": "A warm, invigorating tea drink made by whisking ceremonial-grade match…"
+    },
+    {
+      "id": "690724198fa7e00220baa5bd",
+      "name": "Hot Mocha",
+      "image": "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/the_perfect_mo…",
+      "price": 3.3,
+      "category": "hot",
+      "description": "A classic treat that blends rich espresso with steamed milk and your c…"
+    },
+    {
+      "id": "690725918fa7e00220baa5be",
+      "name": "Hot Americano",
+      "image": "https://berrynco.com/wp-content/uploads/2023/06/Americano-Coffee-thmbn…",
+      "price": 3.0,
+      "category": "hot",
+      "description": "A simple, strong coffee made by adding hot water to a shot or two of b…"
+    },
+    {
+      "id": "6907262e8fa7e00220baa5bf",
+      "name": "Hot Chocolate",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/30/2020/10/Cl…",
+      "price": 3.36,
+      "category": "hot",
+      "description": "A timeless, comforting drink made by stirring rich cocoa with steamed …"
+    },
+    {
+      "id": "69072ccb8fa7e00220baa5c1",
+      "name": "Latte Frappe",
+      "image": "https://www.arkadiabeverages.com.au/assets/main/RECIPES/_800xAUTO_crop…",
+      "price": 4.06,
+      "category": "frappe",
+      "description": "A blended and icy version of the classic coffee latte, featuring espre…"
+    },
+    {
+      "id": "69072d938fa7e00220baa5c2",
+      "name": "Matcha Frappe",
+      "image": "https://140284859.cdn6.editmysite.com/uploads/1/4/0/2/140284859/RTYTXX…",
+      "price": 4.26,
+      "category": "frappe",
+      "description": "A vibrant green tea beverage where premium matcha powder, milk, and a …"
+    },
+    {
+      "id": "69072ddf8fa7e00220baa5c3",
+      "name": "Vanilla Frappe",
+      "image": "https://cdn11.bigcommerce.com/s-5ljyj9oebs/images/stencil/600x600/prod…",
+      "price": 4.32,
+      "category": "frappe",
+      "description": "A sweet and indulgent blended drink made with a base of rich vanilla s…"
+    },
+    {
+      "id": "69072e328fa7e00220baa5c4",
+      "name": "Strawberry Frappe",
+      "image": "https://wearenotmartha.com/wp-content/uploads/Chocolate-Covered-Strawb…",
+      "price": 4.06,
+      "category": "frappe",
+      "description": "A bright and fruity blend of sweet strawberry purée or syrup, milk, an…"
+    },
+    {
+      "id": "69072e908fa7e00220baa5c5",
+      "name": "Greentea Frappe",
+      "image": "https://www.butteredsideupblog.com/wp-content/uploads/2023/01/Matcha-F…",
+      "price": 4.12,
+      "category": "frappe",
+      "description": "A blended and sweetened drink made with a green tea base (often matcha…"
+    },
+    {
+      "id": "69072ed28fa7e00220baa5c6",
+      "name": "Chocolate Frappe",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQVbUlqQCo5XiLp9…",
+      "price": 4.08,
+      "category": "frappe",
+      "description": "A rich and satisfying frozen blend of chocolate syrup or powder, milk,…"
+    },
+    {
+      "id": "69072f248fa7e00220baa5c7",
+      "name": "Chocolate Cake",
+      "image": "https://sugargeekshow.com/wp-content/uploads/2023/10/easy_chocolate_ca…",
+      "price": 3.05,
+      "category": "cake",
+      "description": "This classic dessert features moist, rich chocolate layers often paire…"
+    },
+    {
+      "id": "69072f6d8fa7e00220baa5c8",
+      "name": "Crepe Cake",
+      "image": "https://teakandthyme.com/wp-content/uploads/2025/01/strawberry-crepe-c…",
+      "price": 3.15,
+      "category": "cake",
+      "description": "This elegant cake is constructed from dozens of thin, delicate crêpes …"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "app": {
+    "name": "Morning Roast",
+    "short": "Morning Roast is a coffee ordering app for cafe customers. You can browse drinks, customize options, add to cart, top up your wallet, and confirm payment using Scan at the shop.",
+    "features": [
+      "Browse menu by category (Hot, Cold, Frappe, Cake)",
+      "Customize drink options like size, sugar, and ice",
+      "Add drinks to cart and confirm orders",
+      "Wallet balance for fast in-store payment",
+      "Top up wallet using ABA, ACLEDA, or Wing",
+      "Scan QR to confirm or verify payment",
+      "Transaction history tracking",
+      "Notifications and account settings"
+    ]
+  },
+  "faqs": [
+    {
+      "tags": ["what is this app", "what is morning roast", "about app"],
+      "answer": "Morning Roast is a cafe ordering app. It helps you browse drinks, customize your order, add to cart, and pay quickly using your wallet and Scan at the cafe."
+    },
+    {
+      "tags": ["how to use", "how do i use the app", "how does it work"],
+      "answer": "Pick a category → choose a drink → customize options → checkout → confirm in Cart → pay with wallet → scan at the cafe."
+    },
+    {
+      "tags": ["top up", "how to top up", "add money"],
+      "answer": "To top up: Tap Top Up → enter amount → choose ABA, ACLEDA, or Wing → continue."
+    },
+    {
+      "tags": ["scan", "what is scan"],
+      "answer": "Scan is used at the cafe to confirm or verify your payment after checkout."
+    }
+  ]
+}

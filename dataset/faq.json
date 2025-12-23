@@ -1,0 +1,16 @@
+{
+  "faqs": [
+    {
+      "question": "Where can I see my wallet balance?",
+      "answer": "Your wallet balance is shown on the Home screen."
+    },
+    {
+      "question": "Where is my cart?",
+      "answer": "Your Cart is where you review and confirm your order before payment."
+    },
+    {
+      "question": "What payment methods are supported?",
+      "answer": "You can top up your wallet using ABA Bank, ACLEDA Bank, or Wing."
+    }
+  ]
+}
